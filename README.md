@@ -14,6 +14,7 @@ Projeto desenvolvido para o **Bootcamp de Cibersegurança da [DIO](https://dio.m
   - [2. Keylogger Simulado](#2-keylogger-simulado)
 - [Reflexão sobre Defesa e Prevenção](#️-reflexão-sobre-defesa-e-prevenção)
 - [Lições Aprendidas](#-lições-aprendidas)
+- [Referências](#-referências)
 
 ---
 
@@ -27,7 +28,7 @@ Projeto desenvolvido para o **Bootcamp de Cibersegurança da [DIO](https://dio.m
 ## 📁 Estrutura do Repositório
 
 ```text
-├── images/             # Capturas de tela dos testes em laboratório (opcional)
+├── images/
 |   |── encrypt.png
 |   |── arquivos_criptografados.png
 |   |── decrypt.png
@@ -36,11 +37,11 @@ Projeto desenvolvido para o **Bootcamp de Cibersegurança da [DIO](https://dio.m
 |   |── keylogger_email.png
 |   |── email_recebido_1.png
 |   |── email_recebido_2.png
-├── scripts/            # Scripts desenvolvidos para estudo em ambiente isolado
+├── scripts/
 |   |── encrypt.py
 |   |── decrypt.py
 |   |── keylogger.py
-└── README.md           # Documentação completa do projeto
+└── README.md
 ```
 
 ---
@@ -137,3 +138,13 @@ A melhor forma de combater malwares é aplicar a **defesa em camadas** (várias 
 4. **O fator humano continua sendo crítico:**  
    Ferramentas e scripts só executam se encontrarem uma porta de entrada. A conscientização dos usuários contra *phishing* e downloads não confiáveis é a primeira e mais importante linha de defesa.
 
+---
+
+## 📚 Referências
+
+Os scripts e experimentos deste estudo tiveram como base conceitual e estrutural os materiais do bootcamp e os seguintes conteúdos audiovisuais, adaptados e testados em ambiente isolado:
+
+- **DIO (Digital Innovation One):** Material didático e orientações do *Bootcamp de Cibersegurança*.
+- **HackStation:** *KEYL0GG€R: Como Fazer e Observar Tudo... | Malware #05*. YouTube. Disponível em: <https://www.youtube.com/watch?v=NfNmaHw-9RY>
+- **Cyph3r:** *Desenvolvendo um Keylogger em Python*. YouTube. Disponível em: <https://youtu.be/thRLCJxErbk?si=thO4tBjN1DJcJfFk>
+- **Douglas Lockshield:** *Eu criei um MALWARE com Python (é MUITO fácil!!)*. YouTube. Disponível em: <https://www.youtube.com/watch?v=rPnkrvINXD0>
